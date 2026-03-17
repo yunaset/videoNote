@@ -1,0 +1,35 @@
+[project]
+name = "xhs-video-downloader"
+version = "1.0.0"
+description = "小红书视频下载工具 - 专注于下载小红书无水印视频文件"
+authors = [
+    { name = "Developer", email = "developer@example.com" },
+]
+readme = "README.md"
+license = "GPL-3.0"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28.0",
+    "aiofiles>=24.1.0",
+    "rich>=13.0.0",
+    "click>=8.1.0",
+    "pyperclip>=1.9.0",
+]
+
+[project.urls]
+Repository = "https://github.com/username/xhs-video-downloader"
+
+[tool.ruff]
+line-length = 88
+indent-width = 4
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
